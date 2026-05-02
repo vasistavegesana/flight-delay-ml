@@ -1,6 +1,5 @@
 data/flights.csv
 data/flights.csv.zip
-*.zip
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
